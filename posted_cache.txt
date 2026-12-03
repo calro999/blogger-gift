@@ -745,3 +745,4 @@ hybridjapan:10000102
 fj-market:10005948
 vanilla:10001279
 shoppress:10003741
+maruei-towel:10003288
