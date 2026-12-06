@@ -777,3 +777,4 @@ hybridjapan:10000099
 miyoshi-ya:10154107
 mames1:10000877
 kagoshimaya:10003646
+patie:10022166
