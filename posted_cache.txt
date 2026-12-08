@@ -791,3 +791,4 @@ belmani:10000192
 hakuchikudo:10001341
 richcandle:10007490
 vanilla:10001278
+shopaz:10193621
