@@ -788,3 +788,4 @@ matiracreation:10001242
 bathroom:10000448
 jiggys-shop:10017971
 belmani:10000192
+hakuchikudo:10001341
