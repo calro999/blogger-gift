@@ -801,3 +801,4 @@ vision-stores:10543687
 nedoco:10000020
 r-mart-plus:10028790
 yabucoffee:10000285
+vidas-web:10000066
