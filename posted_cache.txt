@@ -800,3 +800,4 @@ goods-pro:10003830
 vision-stores:10543687
 nedoco:10000020
 r-mart-plus:10028790
+yabucoffee:10000285
