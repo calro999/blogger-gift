@@ -809,3 +809,4 @@ olivemillstone:10000040
 korea-cosmegram:10000058
 f092096-moka:10000058
 tazimi:10004738
+vision-stores:10544028
