@@ -817,3 +817,4 @@ ivresse:10000110
 freaks-and-co:10000146
 alamode:10025570
 murasakikoubou:10000033
+hybridjapan:10000304
