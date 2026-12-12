@@ -828,3 +828,4 @@ teaon:10000153
 piary:10179226
 kasyou-morin:10000129
 miyoshi-ya:10154102
+tsurunishi:10000666
