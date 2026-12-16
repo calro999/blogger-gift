@@ -870,3 +870,4 @@ odekake:10002491
 cosmo-style:10234681
 leun:10007536
 suzukien:10000422
+sapporo-kawa:10000017
