@@ -898,3 +898,4 @@ kyotoujichanoki:10000022
 kaguzaku:10006128
 shoppress:10003734
 bonsaisaito:10011072
+lucida:10038000
