@@ -894,3 +894,4 @@ momo-fuku-gift:10010192
 patie:10000947
 hakuchikudo:10000989
 jcaviar:10000012
+kyotoujichanoki:10000022
