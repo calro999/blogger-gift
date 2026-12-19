@@ -895,3 +895,4 @@ patie:10000947
 hakuchikudo:10000989
 jcaviar:10000012
 kyotoujichanoki:10000022
+kaguzaku:10006128
