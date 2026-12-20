@@ -912,3 +912,4 @@ f272132-izumisano:10005128
 kushida-yo-kei:10000031
 rush-mall:10019029
 sosuke:10000197
+kagoshimaya:10003647
