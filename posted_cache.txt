@@ -913,3 +913,4 @@ kushida-yo-kei:10000031
 rush-mall:10019029
 sosuke:10000197
 kagoshimaya:10003647
+masayosiryouhin:10007082
