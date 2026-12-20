@@ -915,3 +915,4 @@ sosuke:10000197
 kagoshimaya:10003647
 masayosiryouhin:10007082
 plumriver:10000902
+hybridjapan:10000302
