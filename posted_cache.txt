@@ -947,3 +947,4 @@ wingleshop:10000129
 rakutenkobo-ebooks:14104078
 ohmae-xmas:10003536
 matiracreation:10001740
+hrtechnologies:10376963
