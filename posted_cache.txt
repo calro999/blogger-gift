@@ -963,3 +963,4 @@ f222038-numazu:10000632
 r-food:10001487
 henri-charpentier:10001034
 wingleshop:10000127
+felice-flower:10000033
