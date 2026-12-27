@@ -982,3 +982,4 @@ r-food:10002472
 cosmekitchen:10000958
 apricot-r:10019864
 olsia:10000041
+marumiyacp:10230008
