@@ -986,3 +986,4 @@ marumiyacp:10230008
 oliveisland:10000480
 kagoshimaya:10003650
 adelphos:10000018
+miyoshi-ya:10153638
