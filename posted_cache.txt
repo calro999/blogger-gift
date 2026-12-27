@@ -988,3 +988,4 @@ kagoshimaya:10003650
 adelphos:10000018
 miyoshi-ya:10153638
 rambbit:10196354
+lavett-shop:10128263
