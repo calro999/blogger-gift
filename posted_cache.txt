@@ -984,3 +984,4 @@ apricot-r:10019864
 olsia:10000041
 marumiyacp:10230008
 oliveisland:10000480
+kagoshimaya:10003650
