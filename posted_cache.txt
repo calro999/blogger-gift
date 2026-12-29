@@ -1005,3 +1005,4 @@ moccasin:10026491
 uru-de:10000202
 felice-flower:10000004
 f382027-imabari:10001242
+friend-gift:10048706
