@@ -1009,3 +1009,4 @@ friend-gift:10048706
 akizukien:10000128
 kikuya2535:10070131
 kaguzaku:10006863
+takiemon:10000479
