@@ -1011,3 +1011,4 @@ kikuya2535:10070131
 kaguzaku:10006863
 takiemon:10000479
 morevalue:10000324
+friend-gift:10049089
