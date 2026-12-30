@@ -1013,3 +1013,4 @@ takiemon:10000479
 morevalue:10000324
 friend-gift:10049089
 fleur-de-macaron:10000034
+gadeame:10004268
