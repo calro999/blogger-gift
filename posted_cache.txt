@@ -1024,3 +1024,4 @@ r-food:10002531
 bluehands:10000290
 felice-flower:10000003
 kagoshimaya:10003645
+gregory-collet:10000018
